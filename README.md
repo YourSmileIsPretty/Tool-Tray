@@ -1,6 +1,6 @@
 # Tool Tray для Windows 11
 
-**[Скачать Tool Tray 0.2.3 для Windows 11 x64](https://github.com/YourSmileIsPretty/Tool-Tray/releases/download/v0.2.3/ToolTray-Setup-x64-0.2.3.exe)** · [Установка](#установка) · [Первый запуск](#первый-запуск) · [Обновления](#обновления)
+**[Скачать Tool Tray 0.2.4 для Windows 11 x64](https://github.com/YourSmileIsPretty/Tool-Tray/releases/download/v0.2.4/ToolTray-Setup-x64-0.2.4.exe)** · [Установка](#установка) · [Первый запуск](#первый-запуск) · [Обновления](#обновления)
 
 ![Tool Tray. Управление Zapret из трея Windows](assets/tool-tray-banner.png)
 
